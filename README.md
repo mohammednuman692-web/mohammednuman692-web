@@ -62,6 +62,4 @@
 ---
 
 ### 📊 GitHub Stats### 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mohammednuman692-web&theme=tokyonight" alt="GitHub Streak" />
-</p>
+
